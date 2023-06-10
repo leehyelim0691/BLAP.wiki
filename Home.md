@@ -10,4 +10,3 @@ Welcome to the BLAP wiki!
 ![지출 통계](https://github.com/leehyelim0691/BLAP/assets/48082589/c2fba4d1-900d-4cf3-8ac9-95f2dc03b41e)
 ![지출 페이지](https://github.com/leehyelim0691/BLAP/assets/48082589/cc8c36dd-b335-435d-bcc4-8f6fe43a420a)
 ![지출](https://github.com/leehyelim0691/BLAP/assets/48082589/ba9dfb5d-c4ab-43e6-910d-06fdf988d2c0)
-[BLAP StoryBoard.pptx](https://github.com/leehyelim0691/BLAP/files/11712685/BLAP.StoryBoard.pptx)
