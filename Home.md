@@ -1,0 +1,13 @@
+Welcome to the BLAP wiki!
+![마이페이지](https://github.com/leehyelim0691/BLAP/assets/48082589/58b9c61b-95f2-458b-934c-85063d39b4a3)
+![메인](https://github.com/leehyelim0691/BLAP/assets/48082589/6318c300-aafa-42af-982f-056282da58f9)
+![버킷리스트 상세](https://github.com/leehyelim0691/BLAP/assets/48082589/88e36152-5906-4160-b7f0-286cff503033)
+![버킷리스트 작성](https://github.com/leehyelim0691/BLAP/assets/48082589/9b0f984f-979c-4352-8804-f47746091fd4)
+![버킷리스트](https://github.com/leehyelim0691/BLAP/assets/48082589/a939efce-da5a-4fba-a7cc-8e94a052ef22)
+![지출 상세](https://github.com/leehyelim0691/BLAP/assets/48082589/0b1a71d7-8d42-41ee-ac51-41a353977556)
+![지출 상세페이지](https://github.com/leehyelim0691/BLAP/assets/48082589/0ccaec44-ca13-4e61-a59b-b804053830be)
+![지출 통계 페이지](https://github.com/leehyelim0691/BLAP/assets/48082589/1b13e767-e7ee-4e3d-8e5b-88381f4d9660)
+![지출 통계](https://github.com/leehyelim0691/BLAP/assets/48082589/c2fba4d1-900d-4cf3-8ac9-95f2dc03b41e)
+![지출 페이지](https://github.com/leehyelim0691/BLAP/assets/48082589/cc8c36dd-b335-435d-bcc4-8f6fe43a420a)
+![지출](https://github.com/leehyelim0691/BLAP/assets/48082589/ba9dfb5d-c4ab-43e6-910d-06fdf988d2c0)
+[BLAP StoryBoard.pptx](https://github.com/leehyelim0691/BLAP/files/11712685/BLAP.StoryBoard.pptx)
